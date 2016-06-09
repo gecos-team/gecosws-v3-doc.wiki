@@ -4,6 +4,7 @@
  * CD (si se ha conseguido crear una ISO para cd)
  * DVD
  * USB
+1. ¿Se puede arrancar en modo UEFI?
 1. ¿El menú de arranque detecta y permite iniciar los demás sistemas operativos que hubiera en el PC (windows o linux)?
 1. ¿Se han conservado los datos de las demás particiones?	
 1. ¿Se pueden reformatear y redimensionar particiones?
