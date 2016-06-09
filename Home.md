@@ -2,4 +2,3 @@
 
 Please, add a suffix to pages: "-es" for Spanish and "-en" for English
 
-[Requisitos](Requisitos-es)
